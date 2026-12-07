@@ -1,0 +1,9 @@
+{
+  "name": "@mcphub/worker", "version": "0.1.0", "type": "module",
+  "scripts": { "dev": "tsx watch --env-file=../../.env src/index.ts", "start": "node dist/index.js", "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "test": "vitest run" },
+  "dependencies": {
+    "@mcphub/core": "workspace:*", "@mcphub/crypto": "workspace:*", "@mcphub/db": "workspace:*",
+    "bullmq": "^5.34.0", "ioredis": "^5.4.0"
+  },
+  "devDependencies": { "tsx": "^4.19.0", "typescript": "^5.7.0", "@types/node": "^22.0.0", "vitest": "^3.0.0" }
+}

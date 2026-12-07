@@ -1,0 +1,8 @@
+{
+  "name": "@mcphub/db", "version": "0.1.0", "type": "module",
+  "main": "dist/index.js", "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }, "./test": { "types": "./dist/test.d.ts", "default": "./dist/test.js" } },
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "generate": "drizzle-kit generate", "migrate": "tsx src/migrate.ts" },
+  "dependencies": { "drizzle-orm": "^0.38.0", "postgres": "^3.4.5", "@electric-sql/pglite": "^0.2.17" },
+  "devDependencies": { "drizzle-kit": "^0.30.0", "tsx": "^4.19.0", "typescript": "^5.7.0", "@types/node": "^22.0.0" }
+}

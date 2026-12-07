@@ -1,0 +1,7 @@
+{
+  "name": "@mcphub/core", "version": "0.1.0", "type": "module",
+  "main": "dist/index.js", "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "test": "vitest run" },
+  "dependencies": { "@mcphub/crypto": "workspace:*", "@mcphub/db": "workspace:*", "@mcphub/integrations": "workspace:*" },
+  "devDependencies": { "typescript": "^5.7.0", "@types/node": "^22.0.0", "vitest": "^3.0.0" }
+}
